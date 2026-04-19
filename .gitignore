@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (in case contributors add tooling later)
+node_modules/
+
+# Local environment
+.env
+.env.local
+
+# Local-only vault artifacts — if anyone accidentally creates a vault inside the repo
+authors/
+*.tmp.pdf

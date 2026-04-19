@@ -1,0 +1,43 @@
+---
+type: study-vault-session
+book: "{{BOOK_SLUG}}"
+author: "{{AUTHOR_SLUG}}"
+units: {{UNITS_LIST}}
+passages: "{{PASSAGES_HUMAN}}"
+date: "{{DATE}}"
+tags: {{TAGS}}
+---
+
+# {{PASSAGES_HUMAN}}
+
+## What I understood
+
+> {{USER_EXPLANATION}}
+
+## Reaffirmation and nuance
+
+{{REAFFIRMATION}}
+
+## Corrections
+
+{{CORRECTIONS}}
+
+## Enrichment
+
+{{ENRICHMENT}}
+
+## Connections with other authors
+
+{{CROSS_REFERENCES}}
+
+## Diagram
+
+{{MERMAID_DIAGRAM_OR_NONE}}
+
+## Socratic questions
+
+{{SOCRATIC_QUESTIONS}}
+
+## My final synthesis
+
+{{USER_SYNTHESIS}}

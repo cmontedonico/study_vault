@@ -1,0 +1,22 @@
+---
+type: study-vault-author
+author: "{{AUTHOR_FULL_NAME}}"
+slug: "{{AUTHOR_SLUG}}"
+created: "{{TODAY}}"
+---
+
+# {{AUTHOR_FULL_NAME}}
+
+{{AUTHOR_BIO_PARAGRAPH}}
+
+## Key ideas
+
+{{KEY_IDEAS_BULLETS}}
+
+## Books in this vault
+
+{{BOOKS_LIST}}
+
+---
+
+*This page is a lightweight context card maintained by `study-vault:ingest`. Feel free to expand it with your own notes.*

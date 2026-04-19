@@ -1,0 +1,15 @@
+---
+type: study-vault-insights
+book: "{{BOOK_SLUG}}"
+author: "{{AUTHOR_SLUG}}"
+---
+
+# Insights — {{BOOK_TITLE}}
+
+Thematic index of everything I've explored in this book. Each theme lists sessions where it came up, with a one-line summary.
+
+<!-- generated:start -->
+
+_No themes yet. Run `study-vault:session` to start building this._
+
+<!-- generated:end -->

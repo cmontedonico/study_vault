@@ -1,0 +1,21 @@
+title: "{{TITLE}}"
+original_title: "{{ORIGINAL_TITLE}}"
+author: "{{AUTHOR_FULL_NAME}}"
+author_slug: "{{AUTHOR_SLUG}}"
+translator: null
+edition: null
+language: "{{LANGUAGE}}"
+source_type: "{{SOURCE_TYPE}}"      # pdf_url | pdf_local | pasted_text
+source_reference: "{{SOURCE_REF}}"   # URL, path, or "user-pasted"
+ingested_at: "{{INGESTED_AT}}"
+ingested_by: "study-vault:ingest"
+units:
+  # one entry per chapter/section/passage
+  - id: "{{UNIT_ID}}"
+    title: "{{UNIT_TITLE}}"
+    range: "{{UNIT_RANGE_HUMAN}}"
+progress:
+  last_studied_unit: null
+  last_studied_at: null
+  units_studied: []
+tags: []
