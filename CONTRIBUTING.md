@@ -21,7 +21,7 @@ Thanks for wanting to help. Study Vault is small, intentionally so — it's desi
 1. Fork and clone.
 2. Create a branch: `git checkout -b feature/better-medical-ingest`.
 3. Edit the relevant `SKILL.md` or docs.
-4. Test by symlinking your local copy into `~/.claude/skills/` and running Claude Code.
+4. Test by running `./install.sh` to register your forked plugin, or launch Claude Code with `claude --plugin-dir /path/to/your/fork` for a one-off test.
 5. If your change affects behavior, update `docs/session-workflow.md` or the relevant doc.
 6. Open a PR with: what you changed, why, and a transcript showing it working.
 

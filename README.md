@@ -38,11 +38,11 @@ cd study_vault
 ./install.sh
 ```
 
-The installer symlinks the three skills into `~/.claude/skills/`. After it finishes, run Claude Code and you can invoke:
+The installer registers the `study-vault` plugin so its three skills are available inside Claude Code. After it finishes, restart Claude Code and you can invoke:
 
-- `study-vault:ingest`
-- `study-vault:session`
-- `study-vault:review`
+- `/study-vault:ingest`
+- `/study-vault:session`
+- `/study-vault:review`
 
 ### Bootstrap your vault
 
@@ -126,4 +126,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Issues and pull requests welcome, especi
 
 ## Acknowledgments
 
-Built with [Claude Code](https://claude.com/claude-code) and the Superpowers skill system. Inspired by Obsidian's philosophy of plain-text knowledge management, Sönke Ahrens' *How to Take Smart Notes*, and the oldest teaching method we have — Socratic dialogue.
+Built with [Claude Code](https://claude.com/claude-code) and the Superpowers skill system. Inspired by Obsidian's philosophy of plain-text knowledge management and the oldest teaching method we have — Socratic dialogue.

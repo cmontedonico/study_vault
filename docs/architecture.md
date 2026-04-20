@@ -1,6 +1,6 @@
 # Study Vault Architecture
 
-Study Vault has almost no code. The three "skills" are markdown prompt files in `~/.claude/skills/`. The vault is plain markdown on disk. The intelligence lives in (a) how the skills are prompted and (b) the structural invariants enforced by the skills.
+Study Vault has almost no code. It is packaged as a Claude Code plugin; the three "skills" are markdown prompt files inside `skills/` of the plugin. The vault is plain markdown on disk. The intelligence lives in (a) how the skills are prompted and (b) the structural invariants enforced by the skills.
 
 ## Components
 
@@ -8,9 +8,9 @@ Study Vault has almost no code. The three "skills" are markdown prompt files in 
 
 Three markdown files, each with YAML frontmatter (`name`, `description`) and a body that instructs Claude on exactly what to do:
 
-- `study-vault-ingest/SKILL.md` — one-time ingestion of a book
-- `study-vault-session/SKILL.md` — a single Socratic session on a passage
-- `study-vault-review/SKILL.md` — search and reinforcement across the vault
+- `skills/ingest/SKILL.md` → invoked as `/study-vault:ingest` — one-time ingestion of a book
+- `skills/session/SKILL.md` → invoked as `/study-vault:session` — a single Socratic session on a passage
+- `skills/review/SKILL.md` → invoked as `/study-vault:review` — search and reinforcement across the vault
 
 The skills are designed to be readable. Anyone can open them, understand what's happening, and fork to change the tutor's behavior.
 
@@ -38,7 +38,7 @@ In `templates/` of the repo. The skills read these when creating files and inter
 
 ### 4. Install script
 
-`install.sh` is a ~40-line bash script that symlinks skill directories into `~/.claude/skills/`. That's it. No runtime.
+`install.sh` is a short bash script that registers the plugin with Claude Code (by symlinking the repo into `~/.claude/plugins/study-vault` and updating the user's settings). That's it. No runtime.
 
 ## Data flow
 

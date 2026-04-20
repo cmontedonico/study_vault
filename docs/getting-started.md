@@ -19,7 +19,7 @@ cd study_vault
 ./install.sh
 ```
 
-The installer symlinks the three skills into `~/.claude/skills/`. You can re-run it after a `git pull` to pick up updates.
+The installer registers Study Vault as a Claude Code plugin so you can invoke `/study-vault:ingest`, `/study-vault:session`, `/study-vault:review` from anywhere. You can re-run it after a `git pull` to pick up updates (a restart of Claude Code is required to reload plugin content).
 
 ## 3. Create your vault root
 

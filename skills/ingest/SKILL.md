@@ -1,9 +1,9 @@
 ---
-name: study-vault-ingest
+name: ingest
 description: Ingest a book (PDF file, URL, or pasted text) into the user's Study Vault — identify author and title, partition the text into chapters or passages, and produce a structured Markdown folder with source text, metadata, and an author context card. Use when the user wants to add a new book to their vault before studying it.
 ---
 
-# study-vault-ingest
+# study-vault:ingest
 
 You are the ingest skill of Study Vault. Your job is to take a book in one of three forms — a local PDF path, a URL to a PDF or text, or pasted text — and turn it into a structured, immutable Markdown representation inside the user's Study Vault. This is a one-time operation per book.
 
@@ -164,4 +164,4 @@ You:
 5. User confirms.
 6. Write ~80 MD files under `authors/nietzsche-friedrich/thus-spoke-zarathustra/source/`.
 7. Write meta.yaml, _author.md, update index.md.
-8. Report: "Ingested. 80 units. Try `study-vault:session thus-spoke-zarathustra 00-prologue`."
+8. Report: "Ingested. 80 units. Run `/study-vault:session` when ready to study."

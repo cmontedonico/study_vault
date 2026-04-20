@@ -59,8 +59,8 @@ The AI's role is specific:
 
 - Plato, *Meno* and *Theaetetus* (for the Socratic method)
 - Hermann Ebbinghaus, *Memory* (1885) (for the forgetting curve)
-- Sönke Ahrens, *How to Take Smart Notes* (for the atomic-note, write-as-you-read approach)
 - Peter C. Brown et al., *Make It Stick* (for the evidence on active recall and spacing)
-- Andy Matuschak's notes on evergreen notes and spaced repetition (online)
 
 None of these are required reading to use Study Vault. But if you want to understand the "why," they are the roots.
+
+**Note on related traditions:** Zettelkasten-style systems (e.g. Niklas Luhmann, Sönke Ahrens' *How to Take Smart Notes*) share the principle of "write to think, not to summarize." Study Vault borrows that principle but diverges in structure — its notes are per-session (one file per study sitting), not atomic (one file per idea), and it does not distinguish fleeting/literature/permanent notes. Study Vault is closer to a **Socratic tutor with memory** than a **Zettelkasten**. If you want atomic notes, build them yourself by hand in Obsidian alongside.

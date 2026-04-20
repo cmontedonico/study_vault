@@ -38,23 +38,29 @@ Two things to adjust:
 
 1. **The saint does not merely sing and pray.** The text says he *sings, laughs, cries, and mumbles* — *"ich singe; und wenn ich singe, lache, weine und murre."* Nietzsche is being careful: the saint's religious practice includes *all* the emotions, not only worship. This matters for why Zarathustra does not try to convert him. The saint's way is already whole; Zarathustra does not disrupt whole things.
 
-2. **The townspeople do not think Zarathustra is a tightrope walker.** They are *waiting* for the tightrope walker, and Zarathustra starts speaking *while they wait*. The crowd's misunderstanding is not that they confuse him — it's that they are not there for him at all. They came to be entertained. This is worse than confusion: it's structural indifference. It foreshadows the scene when the real tightrope walker falls and dies, and no one cares until Zarathustra carries the body away.
+2. **The townspeople do not think Zarathustra is a tightrope walker.** They are *waiting* for the tightrope walker, and Zarathustra starts speaking *while they wait*. The crowd's misunderstanding is not that they confuse him — it's that they are not there for him at all. They came to be entertained. This is worse than confusion: it's structural indifference.
 
-## Phase 3c — Enrichment
+## Phase 3c — Enrichment within the passage and backward in the book
 
 A few things you likely can't get from the passage alone:
 
-- **The saint has not yet heard that God is dead.** This line (Prologue §2) is where Nietzsche's most famous phrase enters the book. Note the context: it is not screamed in a public square; it is a *private observation* Zarathustra makes to himself after a warm encounter. The tone is almost tender. The death of God, for Nietzsche, is not a triumph — it is a *loss* with enormous consequences that Zarathustra is about to spend 500 pages working through.
+- **The saint has not yet heard that God is dead.** This line (Prologue §2) is where Nietzsche's most famous phrase enters the book. Note the context: it is not screamed in a public square; it is a *private observation* Zarathustra makes to himself after a warm encounter. The tone is almost tender. The death of God, for Nietzsche, is not a triumph — it is a loss, and a loss whose weight the passage does not yet unfold.
 
-- **The last man / Superman opposition** you named is Nietzsche's opening move, but he will spend the rest of the book *complicating* it. The Superman is not a super-human in the comic-book sense; it is a principle of continuous self-overcoming. The last man is not contemptible in the ordinary sense — he is contemptible precisely because he is *content*.
+- **The last man / Superman opposition** you named is Nietzsche's opening move in this passage. Note how he defines them against each other — not as two types of persons, but as two *directions*: the last man closes in on comfort, the Superman keeps overcoming. The framing is structural rather than descriptive.
 
-- **Structural note:** Nietzsche wrote Zarathustra in four parts over 1883-1885. The Prologue was written for Part I only. By Part IV, Nietzsche is openly parodying parts of his own Prologue. If the Superman begins to sound like a doctrine, that is the setup — Nietzsche himself will undermine it.
+- **Publication context:** Nietzsche wrote Zarathustra in four parts between 1883 and 1885. The Prologue was originally published with Part I. These are the first pages readers encountered of what became a much longer work.
 
-## Phase 3d — Connections with other authors
+## Phase 3d — Cumulative understanding (notes + vault memory)
+
+**Within this book (so far):** This is your first session on Zarathustra, so there is no prior thread to extend yet. What this session establishes is a baseline frame — a hero who descends out of *over-fullness* rather than duty, who distinguishes between *listeners who are complete* (the saint, unreachable) and *listeners who are absent* (the crowd, unavailable). Future sessions in this book will let us trace how this opening frame holds up or gets complicated.
+
+**Across the vault:** This is your first book in the vault, so there are no cross-book connections yet. Once you have more books studied, this section will surface specific earlier notes of yours where similar themes appeared.
+
+## Phase 3e — Connections with other authors
 
 *(This is the first book in the vault — no internal cross-references. Run with `--cross-references` to allow external citations.)*
 
-## Phase 3e — Diagram
+## Phase 3f — Diagram
 
 ```mermaid
 graph LR
@@ -75,7 +81,7 @@ graph LR
   end
 ```
 
-## Phase 3f — Socratic questions
+## Phase 3g — Socratic questions
 
 1. Zarathustra descends because he is overfull, not because the world is in need. If his teaching is motivated by his own psychological pressure rather than the world's demand, what does that mean for the *validity* of the teaching? Is an over-full teacher a better or worse teacher than a dutiful one?
 
@@ -89,9 +95,9 @@ graph LR
 >
 > For question 2 — I think this is about not diluting the message. The saint is complete; trying to teach him would just annoy him. There are people in my own life like that — people whose worldview I wouldn't want to interrupt even if I could. Nietzsche is saying: know who your audience is.
 >
-> For question 3 — I would keep speaking, but differently. Once I knew the crowd was not for me, I would speak *not for them* — I'd speak as a way of clarifying the teaching for myself, with the crowd as backdrop. The tightrope walker falling changes everything anyway: that's when the real audience might appear.
+> For question 3 — I would keep speaking, but differently. Once I knew the crowd was not for me, I would speak *not for them* — I'd speak as a way of clarifying the teaching for myself, with the crowd as backdrop. Speaking still has value as an act of self-clarification even when the audience is wrong.
 >
-> So my synthesis: the Prologue sets up three kinds of listeners — those who are whole (the saint, unreachable), those who are indifferent (the crowd, un-teachable), and those who can be reached only by *example*, not words (eventually, the corpse of the tightrope walker teaches Zarathustra more than any speech). Teaching, for Nietzsche, is not about what you say. It's about what you embody, and who happens to be watching at the moment when your embodiment is visible.
+> So my synthesis: the Prologue sets up two kinds of listeners so far — those who are whole (the saint, unreachable, because he has his own complete practice) and those who are indifferent (the crowd, unavailable, because they came for entertainment). Teaching, in these opening passages, is not about what you say; it's about whether the listener is even there to hear.
 
 ## Phase 5 — Note saved
 
@@ -103,11 +109,10 @@ Proposed themes for `_insights.md`:
 
 - `death-of-god` — tender rather than triumphal, in a private observation to self
 - `descent-and-overfullness` — teaching motivated by internal pressure, not external demand
-- `last-man-vs-superman` — first statement of the opposition, framed as bridge-vs-resting-place
-- `who-can-be-taught` — three kinds of listener: whole / indifferent / ready-for-example
-- `superman-as-direction` — not a type of person but a principle of self-overcoming
+- `last-man-vs-superman` — first statement of the opposition, framed as two directions
+- `who-can-be-taught` — two kinds of listener so far: whole / indifferent
 
-The user accepts all five. Entries added to `_insights.md`.
+The user accepts all four. Entries added to `_insights.md`.
 
 ## Phase 7 — Meta updated
 
@@ -124,4 +129,4 @@ The global `index.md` now shows Thus Spoke Zarathustra as "Currently reading" an
 
 ## Phase 9 — Report
 
-> Saved to `notes/2026-04-19-prologue.md`. Added 5 themes to `_insights.md`. Suggested next unit: Prologue 6-10 — where the tightrope walker falls and Zarathustra carries the body.
+> Saved to `notes/2026-04-19-prologue-1-5.md`. Added 4 themes to `_insights.md`.

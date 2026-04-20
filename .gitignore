@@ -17,6 +17,9 @@ node_modules/
 .env
 .env.local
 
+# Claude Code local settings (per-developer state, not shared)
+.claude/settings.local.json
+
 # Local-only vault artifacts — if anyone accidentally creates a vault inside the repo
 authors/
 *.tmp.pdf

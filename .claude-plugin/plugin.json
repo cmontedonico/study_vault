@@ -1,0 +1,12 @@
+{
+  "name": "study-vault",
+  "description": "An AI-assisted Socratic study companion for books. Ingest a book, explain what you understood, and an AI tutor reaffirms, corrects with citations from the source, enriches, and asks Socratic questions — saving the dialogue as Markdown in your Obsidian vault.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Carlos Montedonico",
+    "url": "https://github.com/cmontedonico"
+  },
+  "homepage": "https://github.com/cmontedonico/study_vault",
+  "license": "MIT",
+  "keywords": ["study", "socratic", "obsidian", "learning", "notes"]
+}
